@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.2",
+  "versionCode": 9,
+  "versionName": "1.4.3",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 修复高版本安卓跨应用点击被系统遮挡拦截的问题\n• 新增 Telegram 交流群入口与应用内快速更新\n• 优化悬浮窗流畅度与整体体验",
-  "releaseNotesEn": "• Fixed cross-app touch occlusion blocking on newer Android versions\n• Added official Telegram community group & in-app update\n• Improved floating bar smoothness & overall experience"
+  "releaseNotesZh": "• 优化点击间隔精准度与高速连点响应\n• 优化参数修改自动同步与录制回放体验\n• 新增 Telegram 交流群入口与应用内快速更新",
+  "releaseNotesEn": "• Improved click interval accuracy & high-speed tapping\n• Auto-sync parameter edits & smoother macro replay\n• Official Telegram community group & in-app update"
 }
