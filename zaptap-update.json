@@ -6,6 +6,6 @@
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "v1.4.1 安全与体验升级：\n1. 新增硬件密钥库（Android Keystore）与三钟防改时特权保护\n2. 新增 APK 官方签名完整性保护与深度混淆加固\n3. 新增 AdMob 审核期无填充智能放行开关与 Telegram 交流群入口",
-  "releaseNotesEn": "v1.4.1 Security & UX Upgrade:\n1. Hardware Keystore HMAC & triple-clock anti-tamper time guard\n2. APK signature integrity verification & R8 class-hierarchy hardening\n3. Remote-controlled No-Fill courtesy fallback & Telegram community group"
+  "releaseNotesZh": "• 新增 Telegram 交流群入口\n• 支持应用内版本检查与快速更新\n• 优化连点稳定性与整体使用体验",
+  "releaseNotesEn": "• Added official Telegram community group\n• Added in-app update checker\n• Improved clicking stability & overall experience"
 }
