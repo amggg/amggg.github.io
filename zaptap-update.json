@@ -1,0 +1,9 @@
+{
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
+  "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
+  "releaseNotesZh": "v1.4.0 更新内容：\n1. 新增 Telegram 官方交流群一键直达入口\n2. 新增内部更新 APK 入口（支持应用内直接下载并安装最新安装包）\n3. 支持智能识色触发点击、贴边半透明迷你折叠球与 17 国语言",
+  "releaseNotesEn": "What's new in v1.4.0:\n1. Added official Telegram community group shortcut\n2. Added internal APK updater with live progress & one-tap install\n3. Smart Color-Trigger clicking, mini edge ball & 17 languages"
+}
