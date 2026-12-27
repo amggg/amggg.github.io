@@ -1,11 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.4",
+  "versionCode": 11,
+  "versionName": "1.5.0",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 全场景滑动新增实时动态流光轨迹与导流指示特效\n• 优化点击间隔精准度与参数自动同步体验\n• 新增 Telegram 交流群入口与应用内快速更新",
-  "releaseNotesEn": "• Added real-time glowing swipe trajectory trails across all swipe modes\n• Improved click interval accuracy & auto-saved parameter edits\n• Official Telegram community group & in-app update"
+  "releaseNotesZh": "• 脚本库新增醒目「导出分享」入口（支持压缩分享口令与 .json 文件导出/导入）\n• 新增跨手机屏幕分辨率自动换算适配坐标功能\n• 全场景滑动新增实时动态流光轨迹特效",
+  "releaseNotesEn": "• Added prominent Script Export & Share (compact share codes + .json file export/import)\n• Automatic cross-device screen resolution coordinate adaptation\n• Real-time glowing swipe trajectory trails across all swipe modes"
 }
