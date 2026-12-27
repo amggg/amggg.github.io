@@ -1,11 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5.0",
+  "versionCode": 12,
+  "versionName": "1.5.1",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 脚本库新增醒目「导出分享」入口（支持压缩分享口令与 .json 文件导出/导入）\n• 新增跨手机屏幕分辨率自动换算适配坐标功能\n• 全场景滑动新增实时动态流光轨迹特效",
-  "releaseNotesEn": "• Added prominent Script Export & Share (compact share codes + .json file export/import)\n• Automatic cross-device screen resolution coordinate adaptation\n• Real-time glowing swipe trajectory trails across all swipe modes"
+  "releaseNotesZh": "• 激励视频一键同时解锁「多点 & 滑动编排」与「真人轨迹录制」\n• 脚本库支持分享口令与 .json 文件导出导入及跨分辨率适配\n• 全场景滑动新增实时动态流光轨迹特效",
+  "releaseNotesEn": "• 1 rewarded video now unlocks both Multi-Point & Swipe and Live Macro Recorder\n• Script export/import with compact share codes & cross-screen resolution scaling\n• Real-time glowing swipe trajectory trails"
 }
