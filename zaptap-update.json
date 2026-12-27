@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.1",
+  "versionCode": 13,
+  "versionName": "1.6.0",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 激励视频一键同时解锁「多点 & 滑动编排」与「真人轨迹录制」\n• 脚本库支持分享口令与 .json 文件导出导入及跨分辨率适配\n• 全场景滑动新增实时动态流光轨迹特效",
-  "releaseNotesEn": "• 1 rewarded video now unlocks both Multi-Point & Swipe and Live Macro Recorder\n• Script export/import with compact share codes & cross-screen resolution scaling\n• Real-time glowing swipe trajectory trails"
+  "releaseNotesZh": "• 新增物理音量键一键急停与盲操启停模式\n• 升级拟人防风控（随机时间波动 + 微弧滑动 + 间歇休息）\n• 新增双指放大/缩小手势、系统返回与纯延时等待节点\n• 新增下拉状态栏快捷磁贴与绑定应用自动弹出悬浮球",
+  "releaseNotesEn": "• Hardware Volume key emergency stop & start/stop toggle\n• Upgraded humanized anti-detection (timing variance, curved swipe & periodic rest)\n• Two-finger Pinch/Zoom gestures, System Back & pure Wait nodes\n• Quick Settings pull-down tile & per-app auto-pop floating ball"
 }
