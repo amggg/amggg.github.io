@@ -1,11 +1,11 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.1",
+  "versionCode": 16,
+  "versionName": "1.8.0",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 新增一键分享推荐功能：支持扫码海报分享、链接复制与安装包直传\n• 新增离线「局部识图点击」：框选屏幕图标/按钮，出现时自动定位点击\n• 新增物理音量键急停、双指缩放/返回/等待节点与绑定应用自动弹球",
-  "releaseNotesEn": "• New App Share & Recommend: share QR poster card, copy download link, or send APK\n• Offline Smart Image Trigger: crop any button/icon to auto-locate & tap\n• Hardware Volume emergency stop, Pinch/Zoom, Quick Settings tile & App Auto-Pop"
+  "releaseNotesZh": "• 脚本库新增分组管理：支持新建、重命名、安全删除分组以及单选/批量移动脚本\n• 新增扫码推荐海报分享、下载链接复制与安装包直传\n• 新增离线「局部识图点击」、物理音量键急停与绑定应用自动弹球",
+  "releaseNotesEn": "• New Script Folder Groups: create, rename, delete groups & single/batch move scripts\n• App Share & Recommend with QR poster card, download link & APK transfer\n• Offline Smart Image Trigger, Volume emergency stop & App Auto-Pop"
 }
