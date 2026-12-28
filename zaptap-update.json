@@ -1,11 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "1.8.0",
+  "versionCode": 17,
+  "versionName": "1.8.1",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 脚本库新增分组管理：支持新建、重命名、安全删除分组以及单选/批量移动脚本\n• 新增扫码推荐海报分享、下载链接复制与安装包直传\n• 新增离线「局部识图点击」、物理音量键急停与绑定应用自动弹球",
-  "releaseNotesEn": "• New Script Folder Groups: create, rename, delete groups & single/batch move scripts\n• App Share & Recommend with QR poster card, download link & APK transfer\n• Offline Smart Image Trigger, Volume emergency stop & App Auto-Pop"
+  "releaseNotesZh": "• 新增应用内语言切换入口：支持 17 种语言实时自由切换\n• 脚本库新增分组管理：支持新建、重命名、安全删除分组与跨组移动\n• 新增扫码推荐海报分享与离线「局部识图点击」",
+  "releaseNotesEn": "• New In-App Language Switcher: switch across 17 languages anytime\n• Script Folder Groups: create, rename, delete groups & single/batch move scripts\n• App Share QR Poster & Offline Smart Image Trigger"
 }
