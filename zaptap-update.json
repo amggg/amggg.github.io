@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.0",
+  "versionCode": 15,
+  "versionName": "1.7.1",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 新增离线「局部识图点击」：框选屏幕图标/按钮，出现时自动定位点击\n• 新增物理音量键急停与盲操启停模式\n• 升级拟人防风控三件套（变速波动 + 微弧滑动 + 间歇休息）\n• 新增双指缩放、系统返回/等待节点、下拉快捷磁贴与绑定应用自动弹球",
-  "releaseNotesEn": "• New Offline Smart Image Trigger: crop any button/icon to auto-locate & tap\n• Hardware Volume key emergency stop & start/stop toggle\n• Upgraded humanized anti-detection (timing variance, curved swipe & periodic rest)\n• Two-finger Pinch/Zoom, System Back/Wait nodes, Quick Settings tile & App Auto-Pop"
+  "releaseNotesZh": "• 新增一键分享推荐功能：支持扫码海报分享、链接复制与安装包直传\n• 新增离线「局部识图点击」：框选屏幕图标/按钮，出现时自动定位点击\n• 新增物理音量键急停、双指缩放/返回/等待节点与绑定应用自动弹球",
+  "releaseNotesEn": "• New App Share & Recommend: share QR poster card, copy download link, or send APK\n• Offline Smart Image Trigger: crop any button/icon to auto-locate & tap\n• Hardware Volume emergency stop, Pinch/Zoom, Quick Settings tile & App Auto-Pop"
 }
