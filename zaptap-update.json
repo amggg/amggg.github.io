@@ -1,11 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "1.8.2",
+  "versionCode": 19,
+  "versionName": "1.8.3",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 桌面名称升级为「秒点连点器」，方便手机全局快速搜索\n• 脚本库预置 3 款实用示例脚本，开箱即用\n• 新增 Android 13+ 无障碍受限设置快捷解锁指引与 17 种语言支持",
-  "releaseNotesEn": "• Added 3 ready-to-use Starter Templates (Short Video Swipe, Page Turn & Game Dual-Tap)\n• Added Android 13+ Restricted Settings quick-unlock guide & 17-language switcher\n• Script Folder Groups, App Share QR Poster & Offline Smart Image Trigger"
+  "releaseNotesZh": "• 优化激励视频单次点击即时响应与审核期解锁体验\n• 桌面名称升级为「秒点连点器」并预置 3 款实用示例脚本\n• 支持 17 种语言实时切换与脚本库文件夹分组管理",
+  "releaseNotesEn": "• Improved single-tap Rewarded Video loading & unlock responsiveness\n• Added 3 ready-to-use Starter Templates & 17-language switcher\n• Script Folder Groups, App Share QR Poster & Offline Smart Image Trigger"
 }
