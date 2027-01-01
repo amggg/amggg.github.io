@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "1.8.5",
+  "versionCode": 22,
+  "versionName": "1.8.6",
   "apkUrl": "https://amggg.github.io/downloads/ZapTap-latest.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.indie.tapflow.autoclicker",
   "telegramUrl": "https://t.me/+TV0cn1-sD1RjODE0",
   "allowNoFillCourtesyPass": true,
   "courtesyPassHours": 2,
-  "releaseNotesZh": "• 脚本库删除脚本新增二次确认弹窗，防止误触误删\n• 悬浮控制条新增独立「保存」按钮并取消动作自动保存\n• 支持 17 种语言实时切换与脚本分组管理",
-  "releaseNotesEn": "• Added confirmation dialog before deleting scripts to prevent accidental taps\n• Added dedicated Save button on floating control bar & disabled automatic background saving\n• 17-language switcher & Script Folder Groups"
+  "releaseNotesZh": "• 优化脚本「绑定应用」体验：点击运行脚本时自动拉起绑定应用并挂载悬浮窗，平时单独打开应用零弹窗打扰\n• 脚本库删除新增二次确认弹窗，悬浮控制条支持手动命名选组保存",
+  "releaseNotesEn": "• Improved Bound App Launch: tapping Run on a bound script now launches the target app with your script overlay (no unwanted popups when opening apps normally)\n• Delete confirmation dialog & manual Save button on floating control bar"
 }
